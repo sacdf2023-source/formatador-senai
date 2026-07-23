@@ -23,7 +23,7 @@ if IS_WINDOWS:
 # ---------------------------------------------------------
 # 🔑 CHAVE DA API GROQ (COLE SUA CHAVE AQUI)
 # ---------------------------------------------------------
-CHAVE_LOCAL = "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"
+CHAVE_LOCAL = ""
 
 try:
     GROQ_API_KEY = st.secrets["GROQ_API_KEY"]

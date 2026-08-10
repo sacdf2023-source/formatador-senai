@@ -21,7 +21,7 @@ if IS_WINDOWS:
         IS_WINDOWS = False
 
 # ---------------------------------------------------------
-# 🔑 CHAVE DA API GROQ (COLE SUA CHAVE AQUI)
+# 🔑 CHAVE DA API GROQ (BUSCA SEGURA NAS SECRETS DO STREAMLIT)
 # ---------------------------------------------------------
 CHAVE_LOCAL = ""
 
@@ -181,8 +181,8 @@ def clonar_box_interno(doc, p_ponto_insercao, palavra_chave_box, texto_conteudo)
 if st.button("✨ Formatar Documento Agora", type="primary", use_container_width=True):
     if not texto_rascunho.strip():
         st.error("Por favor, cole um texto ou envie um arquivo antes de continuar!")
-    elif GROQ_API_KEY == "COLE_SUA_CHAVE_GROQ_AQUI" or not GROQ_API_KEY:
-        st.error("⚠️ Insira sua chave da Groq na linha 23 do arquivo app.py!")
+    elif not GROQ_API_KEY:
+        st.error("⚠️ Chave da API Groq não encontrada! Adicione GROQ_API_KEY nas Secrets do Streamlit Cloud.")
     else:
         with st.spinner("🤖 A IA está organizando a apostila..."):
             try:
